@@ -1,9 +1,7 @@
-import React from 'react'
-
-const page = () => {
+export default function GalleryPage() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <h1>Gallery</h1>
+    </div>
+  );
 }
-
-export default page

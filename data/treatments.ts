@@ -55,7 +55,7 @@ export const treatments: Treatment[] = [
 
 export function getTreatment(slug:string){
 
-return services.find(
+return treatments.find(
 (item)=>item.slug===slug
 );
 

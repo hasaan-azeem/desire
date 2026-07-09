@@ -8,8 +8,6 @@ import {
   FaTiktok,
 } from "react-icons/fa";
 
-import CTA from "./CTA";
-
 const treatments = [
   "Laser Hair Removal",
   "Hydra Facial",

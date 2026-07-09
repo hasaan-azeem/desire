@@ -12,10 +12,6 @@ import Footer from "@/components/layout/Footer";
 import { cn } from "@/lib/utils";
 import LenisProvider from "./providers/LenisProvider";
 
-import { TransitionProvider } from "@/components/transition/TransitionProvider";
-import TransitionOverlay from "@/components/transition/TransitionOverlay";
-import PageTransition from "@/components/transition/PageTransition";
-
 const playfairDisplayHeading = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-heading",
@@ -60,18 +56,11 @@ export default function RootLayout({
       )}
     >
       <body className="min-h-screen flex flex-col">
-        <TransitionProvider>
-          <TransitionOverlay />
-
-          <LenisProvider>
-            <Navbar />
-            <PageTransition>
-              <main className="flex-1">{children}</main>
-            </PageTransition>
-
-            <Footer />
-          </LenisProvider>
-        </TransitionProvider>
+        <LenisProvider>
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </LenisProvider>
       </body>
     </html>
   );

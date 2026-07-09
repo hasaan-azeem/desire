@@ -1,6 +1,6 @@
 "use client";
 
-import TransitionLink from "@/components/transition/TransitionLink";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -39,34 +39,34 @@ export default function Navbar() {
         >
           <div className="flex items-center justify-between px-6 lg:px-8 py-4">
             {/* Logo */}
-            <TransitionLink
+            <Link
               href="/"
               className="text-xl font-semibold tracking-wide text-neutral-900"
             >
               Desire Aesthetics
-            </TransitionLink>
+            </Link>
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-8">
               {navLinks.map((item) => (
-                <TransitionLink
+                <Link
                   key={item.label}
                   href={item.href}
                   className="text-sm font-medium text-neutral-700 transition hover:text-rose-500"
                 >
                   {item.label}
-                </TransitionLink>
+                </Link>
               ))}
             </nav>
 
             {/* Desktop CTA */}
             <div className="hidden lg:flex">
-              <TransitionLink
+              <Link
                 href="/appointment"
                 className="rounded-full bg-black px-6 py-3 text-sm font-medium text-white transition-all duration-300 hover:scale-105 hover:bg-neutral-800"
               >
                 Book Consultation
-              </TransitionLink>
+              </Link>
             </div>
 
             {/* Mobile Button */}
@@ -93,23 +93,23 @@ export default function Navbar() {
         <div className="rounded-3xl border border-white/30 bg-white/80 backdrop-blur-2xl p-6 shadow-2xl">
           <nav className="flex flex-col gap-5">
             {navLinks.map((item) => (
-              <TransitionLink
+              <Link
                 key={item.label}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
                 className="text-neutral-700 font-medium hover:text-rose-500 transition"
               >
                 {item.label}
-              </TransitionLink>
+              </Link>
             ))}
 
-            <TransitionLink
+            <Link
               href="/appointment"
               onClick={() => setMobileOpen(false)}
               className="mt-2 rounded-full bg-black px-5 py-3 text-center text-white"
             >
               Book Consultation
-            </TransitionLink>
+            </Link>
           </nav>
         </div>
       </div>

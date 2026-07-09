@@ -9,6 +9,7 @@ import "./globals.css";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import FloatingActions from "@/components/layout/FloatingActions";
 import { cn } from "@/lib/utils";
 import LenisProvider from "./providers/LenisProvider";
 
@@ -35,6 +36,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Desire Aesthetics",
   description: "Professional aesthetic and skincare treatments",
+  metadataBase: new URL("https://desireaesthetics.pk"),
 };
 
 export default function RootLayout({
@@ -60,6 +62,7 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <FloatingActions />
         </LenisProvider>
       </body>
     </html>

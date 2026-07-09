@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Home, Search } from "lucide-react";
@@ -33,9 +35,9 @@ export default function NotFound() {
           </h1>
 
           <p className="mt-5 max-w-lg text-base leading-7 text-neutral-600 sm:text-lg">
-            The page you&apos;re looking for doesn&apos;t exist, may have been moved, or
-            the URL may be incorrect. You can return to the homepage or browse
-            our treatments.
+            The page you&apos;re looking for doesn&apos;t exist, may have been
+            moved, or the URL may be incorrect. You can return to the homepage
+            or browse our treatments.
           </p>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">

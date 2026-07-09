@@ -188,7 +188,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="mx-auto mt-12 max-w-7xl px-5 md:px-6">
+      <div className="mx-auto mt-8 max-w-7xl px-5 md:px-6">
         <div className="border-t border-rose-100 py-8">
           <div className="flex flex-col items-center justify-between gap-5 text-center text-sm text-neutral-500 md:flex-row">
             <p>

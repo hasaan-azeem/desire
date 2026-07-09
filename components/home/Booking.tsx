@@ -19,7 +19,7 @@ export default function Booking() {
       <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-rose-200/20 blur-[150px]" />
       <div className="absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-pink-200/20 blur-[150px]" />
 
-      <div className="relative mx-auto max-w-7xl px-6">
+      <div className="relative mx-auto max-w-7xl px-4">
         <div className="grid items-center gap-16 lg:grid-cols-2">
           {/* LEFT */}
 
@@ -120,7 +120,7 @@ export default function Booking() {
 
           {/* RIGHT */}
 
-          <div className="rounded-[32px] border border-white/60 bg-white/80 p-4 shadow-2xl backdrop-blur-xl">
+          <div className="rounded-[32px] border border-white/60 bg-white/80 p-3 shadow-2xl backdrop-blur-xl">
             <h3 className="mb-8 text-center font-serif text-3xl">
               Book Your Appointment
             </h3>
@@ -170,12 +170,12 @@ export default function Booking() {
 
               <button
                 type="submit"
-                className="w-full rounded-xl bg-linear-to-r from-rose-500 to-pink-500 py-4 text-lg font-semibold text-white transition hover:scale-[1.02] cursor-pointer"
+                className="w-full rounded-xl bg-linear-to-r from-rose-500 to-pink-500 py-3 text-lg font-semibold text-white cursor-pointer"
               >
                 Book Free Consultation
               </button>
 
-              <p className="text-center text-sm text-neutral-500">
+              <p className="text-center text-sm text-neutral-500 pb-5">
                 We usually respond within 15–30 minutes.
               </p>
             </form>

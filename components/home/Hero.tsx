@@ -31,25 +31,25 @@ export default function Hero() {
             </div>
 
             {/* CTA */}
-            <div className="flex flex-col gap-4 sm:flex-row">
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
               <Link
-                href="/appointment"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-rose-500 px-7 py-3.5 text-white transition-all duration-300 hover:bg-rose-600 hover:shadow-lg hover:shadow-rose-200"
+                href="/contact"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-rose-500 bg-rose-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 ease-in-out hover:bg-white hover:text-rose-500 hover:shadow-xl sm:w-auto"
               >
                 Book Consultation
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
 
               <Link
-                href="/treatments"
-                className="inline-flex items-center justify-center rounded-full border border-neutral-300 bg-white px-7 py-3.5 text-neutral-800 transition-all duration-300 hover:border-rose-300 hover:bg-rose-50"
+                href="#treatments"
+                className="rounded-full border border-rose-200 bg-white px-4 py-2 font-medium text-neutral-800 transition hover:border-rose-400 hover:bg-rose-50 text-center"
               >
                 Explore Treatments
               </Link>
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-1 gap-5 pt-4 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-5 pt-4 sm:grid-cols-3 ">
               {[
                 {
                   number: "4+",
@@ -66,13 +66,15 @@ export default function Hero() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="rounded-3xl border border-neutral-100 bg-white/80 p-6 shadow-md backdrop-blur-md transition hover:-translate-y-1 hover:shadow-lg"
+                  className="rounded-3xl border border-neutral-100 bg-white/80 p-6 shadow-md backdrop-blur-md transition hover:-translate-y-1 hover:shadow-lg text-center"
                 >
-                  <h3 className="text-3xl font-bold text-rose-500">
+                  <h3 className="text-3xl font-bold text-rose-500 text-center ">
                     {item.number}
                   </h3>
 
-                  <p className="mt-1 text-sm text-neutral-600">{item.label}</p>
+                  <p className="mt-1 text-sm text-neutral-600 text-center">
+                    {item.label}
+                  </p>
                 </div>
               ))}
             </div>

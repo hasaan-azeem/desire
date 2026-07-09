@@ -20,6 +20,8 @@ const treatments = [
 const quickLinks = [
   { title: "Home", href: "/" },
   { title: "Treatments", href: "/treatments" },
+  { title: "About", href: "/about" },
+  { title: "Blog", href: "/blog" },
   { title: "Contact", href: "/contact" },
 ];
 
@@ -30,7 +32,6 @@ export default function Footer() {
       <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-rose-300/20 blur-[150px]" />
 
       <div className="relative -mt-10 mx-auto max-w-7xl px-5 py-12 md:px-6 md:py-18">
-
         {/* ================= Map Section ================= */}
         <div className="">
           <div className="mb-8 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">

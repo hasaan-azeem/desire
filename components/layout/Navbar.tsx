@@ -7,9 +7,8 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Treatments", href: "/treatments" },
-  // { label: "Branches", href: "/branches" },
-  // { label: "Gallery", href: "/gallery" },
-  // { label: "Reviews", href: "/reviews" },
+  { label: "About", href: "/about" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -59,11 +58,28 @@ export default function Navbar() {
               ))}
             </nav>
 
+            {/* <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
+              <Link
+                href="/contact"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-rose-500 bg-rose-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 ease-in-out hover:bg-white hover:text-rose-500 hover:shadow-xl sm:w-auto"
+              >
+                Book Consultation
+                <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
+
+              <Link
+                href="#treatments"
+                className="rounded-full border border-rose-200 bg-white px-4 py-2 font-medium text-neutral-800 transition hover:border-rose-400 hover:bg-rose-50 text-center"
+              >
+                Explore Treatments
+              </Link>
+            </div> */}
+
             {/* Desktop CTA */}
             <div className="hidden lg:flex">
               <Link
                 href="/appointment"
-                className="rounded-full bg-black px-6 py-3 text-sm font-medium text-white transition-all duration-300 hover:scale-105 hover:bg-neutral-800"
+                className="group inline-flex items-center justify-center rounded-full border border-transparent bg-black px-6 py-3 text-sm font-medium text-white shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-0.5 hover:border-rose-500 hover:bg-white hover:text-rose-500 hover:shadow-xl"
               >
                 Book Consultation
               </Link>

@@ -39,10 +39,10 @@ export default function Hero() {
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
               <Link
                 href="/contact"
-                className="group inline-flex w-full justify-center items-center gap-2 rounded-full sm:w-auto bg-linear-to-r from-rose-500 to-pink-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 hover:scale-105"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-rose-500 bg-rose-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 ease-in-out hover:bg-white hover:text-rose-500 hover:shadow-xl sm:w-auto"
               >
                 Book Consultation
-                <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
+                <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
 
               <Link
@@ -99,7 +99,7 @@ export default function Hero() {
 
             <div className="relative overflow-hidden rounded-[40px] bg-white shadow-2xl">
               <Image
-                src="/treatments/hero.webp"
+                src="/services/hero.webp"
                 alt="Desire Aesthetics Treatments"
                 width={700}
                 height={850}

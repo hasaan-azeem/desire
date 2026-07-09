@@ -9,6 +9,8 @@ import TreatmentsGrid from "@/components/treatments/TreatmentsGrid";
 import FAQ from "@/components/layout/FAQ";
 import { homeFAQs } from "@/data/faqs";
 import CTA from "@/components/layout/CTA";
+import Testimonials from "@/components/home/Testimonials";
+import Choose from "@/components/home/Choose";
 
 export default function TreatmentsPage() {
   const [search, setSearch] = useState("");
@@ -35,14 +37,16 @@ export default function TreatmentsPage() {
 
           <TreatmentsGrid search={search} category={category} />
           <div className="mt-5 sm:mt-8">
-          <CTA />
-          <FAQ
-            faqs={homeFAQs}
-            title="Everything You"
-            highlight="Need to Know"
-            description="Find answers to the most common questions about our treatments, consultations and appointments."
-          />
-        </div>
+            <Choose />
+            <Testimonials />
+            <CTA />
+            <FAQ
+              faqs={homeFAQs}
+              title="Everything You"
+              highlight="Need to Know"
+              description="Find answers to the most common questions about our treatments, consultations and appointments."
+            />
+          </div>
         </div>
       </section>
     </main>

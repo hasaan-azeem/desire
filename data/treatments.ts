@@ -47,6 +47,36 @@ export const treatments: Treatment[] = [
     description:
       "Reduce fine lines and wrinkles for a smoother and naturally youthful appearance.",
   },
+  {
+    slug:"fillers",
+    title:"Fillers",
+    category:"Injectables",
+    image:"/services/fillers.webp",
+    duration:"20 Minutes",
+    price:"Consultation Required",
+    description:
+      "Reduce fine lines and wrinkles for a smoother and naturally youthful appearance.",
+  },
+  {
+    slug:"whitening",
+    title:"Whitening",
+    category:"Skin Care",
+    image:"/services/whitening.webp",
+    duration:"20 Minutes",
+    price:"Consultation Required",
+    description:
+      "Reduce fine lines and wrinkles for a smoother and naturally youthful appearance.",
+  },
+  {
+    slug:"hair-treatment",
+    title:"Hair Treatment",
+    category:"Hair Care",
+    image:"/services/hair.webp",
+    duration:"20 Minutes",
+    price:"Consultation Required",
+    description:
+      "Reduce fine lines and wrinkles for a smoother and naturally youthful appearance.",
+  },
 
 
 ];

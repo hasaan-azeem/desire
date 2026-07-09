@@ -11,10 +11,10 @@ import {
 
 export default function Booking() {
   return (
-    <section id="booking-form" className="relative overflow-hidden py-14">
+    <section id="booking-form" className="relative overflow-hidden py-20">
       {/* Background */}
 
-      <div className="absolute inset-0 bg-gradient-to-b from-rose-50 via-white to-white" />
+      <div className="absolute inset-0 bg-linear-to-b from-rose-50 via-white to-white" />
 
       <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-rose-200/20 blur-[150px]" />
       <div className="absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-pink-200/20 blur-[150px]" />
@@ -170,7 +170,7 @@ export default function Booking() {
 
               <button
                 type="submit"
-                className="w-full rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 py-4 text-lg font-semibold text-white transition hover:scale-[1.02] cursor-pointer"
+                className="w-full rounded-xl bg-linear-to-r from-rose-500 to-pink-500 py-4 text-lg font-semibold text-white transition hover:scale-[1.02] cursor-pointer"
               >
                 Book Free Consultation
               </button>

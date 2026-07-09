@@ -50,10 +50,11 @@ export default function BranchCard({
           src={branch.image}
           alt={branch.name}
           fill
+          sizes=""
           className="object-cover transition duration-700 group-hover:scale-110"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-black/50 via-transparent" />
 
         <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 backdrop-blur">
           <h3 className="font-serif text-lg">

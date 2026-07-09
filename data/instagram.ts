@@ -1,41 +1,41 @@
 export const instagramPosts = [
   {
-    image: "/instagram/1.png",
+    image: "/instagram/1.webp",
     reel: true,
     href: "https://www.instagram.com/p/DALDsXFopFQ/",
   },
   {
-    image: "/instagram/3.png",
+    image: "/instagram/2.webp",
     reel: true,
     href: "https://www.instagram.com/p/DQu2VztFF_I/",
   },
   {
-    image: "/instagram/4.png",
+    image: "/instagram/3.webp",
     reel: true,
     href: "https://www.instagram.com/p/DQu6GvdiNyw/",
   },
   {
-    image: "/instagram/5.png",
+    image: "/instagram/4.webp",
     reel: true,
     href: "https://www.instagram.com/p/DAiuqDsoiZf/",
   },
   {
-    image: "/instagram/6.png",
+    image: "/instagram/5.webp",
     reel: true,
     href: "https://www.instagram.com/p/DFSkKoGMCRb/",
   },
   {
-    image: "/instagram/7.png",
+    image: "/instagram/6.webp",
     reel: true,
     href: "https://www.instagram.com/p/DF77yFtM3Xy/",
   },
   {
-    image: "/instagram/8.png",
+    image: "/instagram/7.webp",
     reel: true,
     href: "https://www.instagram.com/p/DRiflOsisyM/",
   },
   {
-    image: "/instagram/9.png",
+    image: "/instagram/8.webp",
     reel: true,
     href: "https://www.instagram.com/p/DRigkYtAGQG/",
   },

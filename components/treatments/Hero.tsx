@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden pt-36 pb-24">
+    <section className="relative overflow-hidden pt-30 pb-14 sm:pt-28 sm:pb-16 lg:pt-36 lg:pb-24">
       {/* Background */}
       <div className="absolute inset-0 bg-linear-to-b from-rose-50 via-white to-white" />
 
@@ -19,8 +19,8 @@ export default function Hero() {
           <div>
             {/* Heading */}
 
-            <h1 className="mt-8 font-serif text-4xl leading-tight text-neutral-900 md:text-5xl xl:text-6xl">
-              Discover 
+            <h1 className="mt-6 font-serif text-3xl leading-tight text-neutral-900 sm:text-4xl md:text-5xl xl:text-6xl">
+              Discover
               <span className="block bg-linear-to-r from-rose-500 to-pink-500 bg-clip-text italic text-transparent">
                 Advanced Treatments
               </span>
@@ -28,7 +28,7 @@ export default function Hero() {
 
             {/* Description */}
 
-            <p className="mt-8 max-w-xl text-lg leading-8 text-neutral-600">
+            <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-neutral-600 sm:text-lg sm:leading-8 lg:mx-0">
               From glowing skin to confidence-boosting aesthetic procedures,
               explore our range of FDA-approved treatments performed by
               experienced professionals using advanced technology.
@@ -36,10 +36,10 @@ export default function Hero() {
 
             {/* CTA */}
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-linear-to-r from-rose-500 to-pink-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 hover:scale-105"
+                className="group inline-flex w-full justify-center items-center gap-2 rounded-full sm:w-auto bg-linear-to-r from-rose-500 to-pink-500 px-4 py-2 font-medium text-white shadow-lg transition-all duration-300 hover:scale-105"
               >
                 Book Consultation
                 <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
@@ -47,7 +47,7 @@ export default function Hero() {
 
               <Link
                 href="#treatments"
-                className="rounded-full border border-rose-200 bg-white px-4 py-2 font-medium text-neutral-800 transition hover:border-rose-400 hover:bg-rose-50"
+                className="rounded-full border border-rose-200 bg-white px-4 py-2 font-medium text-neutral-800 transition hover:border-rose-400 hover:bg-rose-50 text-center"
               >
                 Explore Treatments
               </Link>
@@ -55,20 +55,20 @@ export default function Hero() {
 
             {/* Stats */}
 
-            <div className="mt-14 grid grid-cols-3 gap-4">
-              <div className="rounded-3xl border border-rose-100 bg-white p-5 shadow-sm">
+            <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <div className="rounded-3xl border border-rose-100 bg-white p-5 text-center shadow-sm">
                 <h3 className="text-3xl font-bold text-rose-500">20+</h3>
 
                 <p className="mt-1 text-sm text-neutral-600">Treatments</p>
               </div>
 
-              <div className="rounded-3xl border border-rose-100 bg-white p-5 shadow-sm">
+              <div className="rounded-3xl border border-rose-100 bg-white text-center p-5 shadow-sm">
                 <h3 className="text-3xl font-bold text-rose-500">5000+</h3>
 
                 <p className="mt-1 text-sm text-neutral-600">Happy Clients</p>
               </div>
 
-              <div className="rounded-3xl border border-rose-100 bg-white p-5 shadow-sm">
+              <div className="rounded-3xl border border-rose-100 bg-white text-center p-5 shadow-sm">
                 <h3 className="text-3xl font-bold text-rose-500">4+</h3>
 
                 <p className="mt-1 text-sm text-neutral-600">Branches</p>
@@ -78,14 +78,14 @@ export default function Hero() {
 
           {/* RIGHT */}
 
-          <div className="relative -mt-20">
+          <div className="relative order-first mx-auto w-full max-w-md lg:order-last lg:-mt-20 lg:max-w-none">
             {/* Glow */}
 
             <div className="absolute inset-0 rounded-full bg-rose-200/30 blur-[120px]" />
 
             {/* Floating Card */}
 
-            <div className="absolute -left-6 top-12 z-20 hidden rounded-2xl border border-white/70 bg-white/90 p-5 shadow-xl backdrop-blur lg:block">
+            <div className="absolute -left-6 top-12 z-20 hidden rounded-2xl border border-white/70 bg-white/90 p-5 shadow-xl backdrop-blur md:block">
               <p className="text-sm font-semibold text-neutral-900">
                 ✔ FDA Approved
               </p>

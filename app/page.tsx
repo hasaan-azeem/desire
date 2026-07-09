@@ -9,8 +9,10 @@ import Expert from "@/components/home/Expert";
 import InstagramGallery from "@/components/home/InstagramGallery";
 import Booking from "@/components/home/Booking";
 import Branches from "@/components/branch/Branches";
+import FAQ from "@/components/layout/FAQ";
+import { homeFAQs } from "@/data/faqs";
+import CTA from "@/components/layout/CTA";
 
-import CTA from "@/components/home/CTA";
 // import Branches from "@/components/home/Branches";
 
 export const metadata: Metadata = {
@@ -68,8 +70,13 @@ export default function HomePage() {
       <InstagramGallery />
       <Booking />
       <Branches />
-
-      <CTA /> 
+      <FAQ
+        faqs={homeFAQs}
+        title="Everything You"
+        highlight="Need to Know"
+        description="Find answers to the most common questions about our treatments, consultations and appointments."
+      />
+      <CTA />
     </main>
   );
 }

@@ -6,7 +6,9 @@ import Hero from "@/components/treatments/Hero";
 import SearchBar from "@/components/treatments/SearchBar";
 import CategoryFilter from "@/components/treatments/CategoryFilter";
 import TreatmentsGrid from "@/components/treatments/TreatmentsGrid";
-import CTA from "@/components/home/CTA";
+import FAQ from "@/components/layout/FAQ";
+import { homeFAQs } from "@/data/faqs";
+import CTA from "@/components/layout/CTA";
 
 export default function TreatmentsPage() {
   const [search, setSearch] = useState("");
@@ -19,7 +21,7 @@ export default function TreatmentsPage() {
       <section className="relative py-18">
         <div className="absolute inset-0 bg-linear-to-b from-rose-50/40 via-white to-white" />
 
-        <div className="relative mx-auto max-w-7xl px-6">
+        <div className="relative mx-auto max-w-7xl px-2">
           <div className="mb-10 space-y-6">
             <SearchBar
               search={search}
@@ -32,10 +34,17 @@ export default function TreatmentsPage() {
           </div>
 
           <TreatmentsGrid search={search} category={category} />
+          <div className="mt-5 sm:mt-8">
+          <CTA />
+          <FAQ
+            faqs={homeFAQs}
+            title="Everything You"
+            highlight="Need to Know"
+            description="Find answers to the most common questions about our treatments, consultations and appointments."
+          />
+        </div>
         </div>
       </section>
-
-      <CTA />
     </main>
   );
 }

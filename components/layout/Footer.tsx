@@ -8,6 +8,8 @@ import {
   FaTiktok,
 } from "react-icons/fa";
 
+import CTA from "./CTA";
+
 const treatments = [
   "Laser Hair Removal",
   "Hydra Facial",
@@ -20,18 +22,19 @@ const treatments = [
 const quickLinks = [
   { title: "Home", href: "/" },
   { title: "Treatments", href: "/treatments" },
-  { title: "Branches", href: "/branches" },
-  { title: "Gallery", href: "/gallery" },
-  { title: "Reviews", href: "/reviews" },
   { title: "Contact", href: "/contact" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-rose-100 bg-linear-to-b from-white to-rose-50">
-      <div className="relative mx-auto max-w-7xl px-5 pt-6 pb-12 md:px-6 md:pt-10 md:pb-20">
+    <footer className="relative overflow-hidden bg-linear-to-b from-white to-rose-50">
+      <div className="absolute -left-40 top-20 h-96 w-96 rounded-full bg-pink-200/20 blur-[150px]" />
+      <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-rose-300/20 blur-[150px]" />
+
+      <div className="relative -mt-10 mx-auto max-w-7xl px-5 py-12 md:px-6 md:py-18">
+
         {/* ================= Map Section ================= */}
-        <div className="mt-8">
+        <div className="">
           <div className="mb-8 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
             <div>
               <p className="text-sm font-medium uppercase tracking-[0.3em] text-rose-500">
@@ -104,6 +107,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Links */}
+
           <div>
             <h4 className="mb-5 text-lg font-semibold text-neutral-900">
               Quick Links
@@ -184,25 +188,34 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="my-10 border-t border-rose-100" />
+      </div>
+      <div className="mx-auto mt-12 max-w-7xl px-5 md:px-6">
+        <div className="border-t border-rose-100 py-8">
+          <div className="flex flex-col items-center justify-between gap-5 text-center text-sm text-neutral-500 md:flex-row">
+            <p>
+              © {new Date().getFullYear()} Desire Aesthetics. All rights
+              reserved.
+            </p>
 
-        <div className="flex flex-col items-center gap-5 text-center text-sm text-neutral-500 md:flex-row md:justify-between">
-          <p>
-            © {new Date().getFullYear()} Desire Aesthetics. All Rights Reserved.
-          </p>
+            <div className="flex flex-wrap items-center justify-center gap-6">
+              <Link
+                href="/privacy-policy"
+                className="transition hover:text-rose-500"
+              >
+                Privacy Policy
+              </Link>
 
-          <div className="flex flex-wrap justify-center gap-5">
-            <Link href="/privacy" className="hover:text-rose-500">
-              Privacy Policy
-            </Link>
+              <Link
+                href="/terms-and-conditions"
+                className="transition hover:text-rose-500"
+              >
+                Terms & Conditions
+              </Link>
 
-            <Link href="/terms" className="hover:text-rose-500">
-              Terms & Conditions
-            </Link>
-
-            <Link href="/sitemap" className="hover:text-rose-500">
-              Sitemap
-            </Link>
+              <Link href="/sitemap" className="transition hover:text-rose-500">
+                Sitemap
+              </Link>
+            </div>
           </div>
         </div>
       </div>

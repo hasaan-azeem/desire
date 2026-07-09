@@ -21,11 +21,12 @@ export default function Expert() {
         <div className="grid items-center gap-16 lg:grid-cols-[380px_1fr_340px]">
           {/* IMAGE */}
 
-          <div className="relative h-[500px] overflow-hidden rounded-3xl shadow-2xl">
+          <div className="relative h-125 overflow-hidden rounded-3xl shadow-2xl">
             <Image
-              src="/doctors.jfif"
+              src="/doctor.webp"
               alt="Dr Zumar"
               fill
+              sizes="(max-width:768px)100vw,50vw"
               priority
               className="object-cover"
             />
@@ -57,7 +58,7 @@ export default function Expert() {
 
             <Link
               href="/appointment"
-              className="mt-10 inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 px-8 py-4 font-medium text-white shadow-xl transition hover:scale-105"
+              className="mt-10 inline-flex items-center gap-3 rounded-full bg-linear-to-r from-rose-500 to-pink-500 px-8 py-4 font-medium text-white shadow-xl transition hover:scale-105"
             >
               Book Consultation
               <CalendarDays size={18} />
@@ -66,7 +67,7 @@ export default function Expert() {
 
           {/* FEATURES */}
 
-          <div className="rounded-[32px] border border-rose-100 bg-gradient-to-br from-white via-rose-50/70 to-pink-50 p-8 shadow-xl">
+          <div className="rounded-[32px] border border-rose-100 bg-linear-to-br from-white via-rose-50/70 to-pink-50 p-8 shadow-xl">
             <div className="space-y-6">
               {features.map((feature) => (
                 <div key={feature} className="flex items-start gap-4">

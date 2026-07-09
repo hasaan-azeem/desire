@@ -16,7 +16,6 @@ export default function TreatmentCard({
   slug,
   title,
   category,
-  description,
   image,
   duration,
   price,
@@ -29,7 +28,7 @@ export default function TreatmentCard({
         href={`/treatments/${slug}`}
         className="relative block overflow-hidden"
       >
-        <div className="relative aspect-[4/3]">
+        <div className="relative aspect-4/3">
           <Image
             src={image}
             alt={title}
@@ -48,20 +47,20 @@ export default function TreatmentCard({
 
       {/* Content */}
 
-      <div className="p-7">
-        <h3 className="font-serif text-2xl text-neutral-900 transition-colors group-hover:text-rose-500">
+      <div className="p-5 sm:p-7">
+        <h3 className="font-serif text-xl sm:text-2xl text-neutral-900 transition-colors group-hover:text-rose-500">
           {title}
         </h3>
 
         {/* Meta */}
 
-        <div className="mt-7 flex flex-wrap gap-3">
+        <div className="mt-7 flex flex-wrap gap-2">
           <div className="inline-flex items-center gap-2 rounded-full bg-rose-50 px-4 py-2 text-sm font-medium text-neutral-700">
             <Clock3 size={16} className="text-rose-500" />
             {duration}
           </div>
 
-          <div className="inline-flex items-center gap-2 rounded-full bg-rose-50 px-4 py-2 text-sm font-medium text-neutral-700">
+          <div className="inline-flex items-center gap-2 rounded-full bg-rose-50 px-3 py-2 text-xs sm:px-4 sm:text-sm font-medium text-neutral-700">
             <BadgeDollarSign size={16} className="text-rose-500" />
             {price}
           </div>

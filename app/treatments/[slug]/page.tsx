@@ -3,15 +3,21 @@ import type { Metadata } from "next";
 
 import { treatments } from "@/data/treatments";
 
+import Hero from "@/components/treatment-detail/Hero";
+import Overview from "@/components/treatment-detail/Overview";
+import Benefits from "@/components/treatment-detail/Benefits";
+import Process from "@/components/treatment-detail/Process";
+import IdealCandidate from "@/components/treatment-detail/IdealCandidate";
+import FAQ from "@/components/layout/FAQ";
+import { homeFAQs } from "@/data/faqs";
+
 type Props = {
   params: Promise<{
     slug: string;
   }>;
 };
 
-export async function generateMetadata({
-  params,
-}: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
 
   const treatment = treatments.find((item) => item.slug === slug);
@@ -28,9 +34,7 @@ export async function generateMetadata({
   };
 }
 
-export default async function TreatmentDetailPage({
-  params,
-}: Props) {
+export default async function TreatmentDetailPage({ params }: Props) {
   const { slug } = await params;
 
   const treatment = treatments.find((item) => item.slug === slug);
@@ -40,14 +44,30 @@ export default async function TreatmentDetailPage({
   }
 
   return (
-    <main className="py-32">
-      <div className="mx-auto max-w-7xl px-6">
-        <h1 className="font-serif text-5xl">{treatment.title}</h1>
+    <main>
+      {/* Hero Section */}
+      {/* <Breadcrumb title={treatment.title} /> */}
+      <Hero treatment={treatment} />
 
-        <p className="mt-6 max-w-3xl text-lg text-neutral-600">
-          {treatment.description}
-        </p>
-      </div>
+      {/* Overview */}
+      <Overview treatment={treatment} />
+
+      {/* Benefits */}
+      <Benefits title={treatment.title} />
+
+      {/* Procedure */}
+      <Process title={treatment.title} />
+
+      <IdealCandidate title={treatment.title} />
+      {/* FAQ */}
+      <FAQ
+        faqs={homeFAQs}
+        title="Everything You"
+        highlight="Need to Know"
+        description="Find answers to the most common questions about our treatments, consultations and appointments."
+      />
+
+      {/* <BookingCTA /> */}
     </main>
   );
 }

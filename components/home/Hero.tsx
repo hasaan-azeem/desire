@@ -85,7 +85,7 @@ export default function Hero() {
               <div className="absolute inset-0 rounded-full bg-rose-200/30 blur-[90px]" />
 
               <Image
-                src="/hero-image.png"
+                src="/hero-image.webp"
                 alt="Desire Aesthetics"
                 width={700}
                 height={850}

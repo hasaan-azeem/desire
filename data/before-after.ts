@@ -1,38 +1,50 @@
-export const beforeAfterData = [
+export interface BeforeAfterItem {
+  title: string;
+  sessions: string;
+  before: string;
+  after: string;
+}
+
+export const beforeAfterData: BeforeAfterItem[] = [
   {
     title: "Hydra Facial",
-    sessions: "1 Session",
-    before: "/before-after/hydra-before.jfif",
-    after: "/before-after/hydra-after.jfif",
+    sessions: "After 1 Session",
+    before: "/before-after/hydra-before.webp",
+    after: "/before-after/hydra-after.webp",
   },
+
+  {
+    title: "Hydra Facial",
+    sessions: "After 2 Sessions",
+    before: "/before-after/hydra-before.webp",
+    after: "/before-after/hydra-after.webp",
+  },
+
+  {
+    title: "Hydra Facial",
+    sessions: "After 3 Sessions",
+    before: "/before-after/hydra-before.webp",
+    after: "/before-after/hydra-after.webp",
+  },
+
   {
     title: "Laser Hair Removal",
-    sessions: "6 Sessions",
-    before: "/before-after/laser-before.jfif",
-    after: "/before-after/laser-after.jfif",
+    sessions: "After 6 Sessions",
+    before: "/before-after/laser-before.webp",
+    after: "/before-after/laser-after.webp",
   },
+
   {
     title: "Botox",
-    sessions: "2 Weeks",
-    // before: "/before-after/botox-before.jpg",
-    // after: "/before-after/botox-after.jpg",
-    before: "/before-after/hydra-before.jfif",
-    after: "/before-after/hydra-after.jfif",
+    sessions: "After 2 Weeks",
+    before: "/before-after/hydra-before.webp",
+    after: "/before-after/hydra-after.webp",
   },
+
   {
     title: "Skin Whitening",
-    sessions: "4 Sessions",
-    // before: "/before-after/whitening-before.jpg",
-    // after: "/before-after/whitening-after.jpg",
-    before: "/before-after/laser-before.jfif",
-    after: "/before-after/laser-after.jfif",
-  },
-  {
-    title: "Acne Treatment",
-    sessions: "3 Months",
-    // before: "/before-after/acne-before.jpg",
-    // after: "/before-after/acne-after.jpg",
-    before: "/before-after/hydra-before.jfif",
-    after: "/before-after/hydra-after.jfif",
+    sessions: "After 4 Sessions",
+    before: "/before-after/laser-before.webp",
+    after: "/before-after/laser-after.webp",
   },
 ];

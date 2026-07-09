@@ -9,7 +9,7 @@ import { branches } from "@/data/branch-data";
 
 export default function Branches() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-rose-50/30 to-white py-14 lg:py-22">
+    <section className="relative overflow-hidden bg-linear-to-b from-white via-rose-50/30 to-white py-14 lg:py-18">
       {/* Background Glow */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute -left-24 top-20 h-80 w-80 rounded-full bg-rose-200/30 blur-[140px]" />
@@ -31,7 +31,7 @@ export default function Branches() {
 
           <h2 className="mt-4 font-serif text-4xl text-neutral-900 md:text-5xl">
             Visit Us At{" "}
-            <span className="bg-gradient-to-r from-rose-500 to-pink-500 bg-clip-text text-transparent italic">
+            <span className="bg-linear-to-r from-rose-500 to-pink-500 bg-clip-text text-transparent italic">
               Our Locations
             </span>
           </h2>

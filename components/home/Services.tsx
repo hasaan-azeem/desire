@@ -7,7 +7,7 @@ const services = [
   {
     title: "Laser Hair Removal",
     slug: "laser-hair-removal",
-    image: "/services/laser.jpg",
+    image: "/services/laser.webp",
     description:
       "Safe, painless and permanent laser hair reduction for smooth skin.",
     duration: "30-60 min",
@@ -15,7 +15,7 @@ const services = [
   {
     title: "Hydra Facial",
     slug: "hydra-facial",
-    image: "/services/hydra.jpg",
+    image: "/services/hydra.webp",
     description:
       "Deep cleansing, hydration and glowing skin in a single treatment.",
     duration: "45 min",
@@ -23,7 +23,7 @@ const services = [
   {
     title: "Botox",
     slug: "botox",
-    image: "/services/botox.jpg",
+    image: "/services/botox.webp",
     description:
       "Reduce fine lines and wrinkles while maintaining natural expressions.",
     duration: "20 min",
@@ -31,7 +31,7 @@ const services = [
   {
     title: "Lip Fillers",
     slug: "lip-fillers",
-    image: "/services/fillers.jpg",
+    image: "/services/fillers.webp",
     description:
       "Naturally enhanced lips with premium dermal filler treatments.",
     duration: "30 min",
@@ -39,7 +39,7 @@ const services = [
   {
     title: "Hair Treatment",
     slug: "hair-treatment",
-    image: "/services/hair.jpg",
+    image: "/services/hair.webp",
     description:
       "Hair restoration and scalp treatments for stronger healthier hair.",
     duration: "60 min",
@@ -47,7 +47,7 @@ const services = [
   {
     title: "Skin Whitening",
     slug: "skin-whitening",
-    image: "/services/whitening.jpg",
+    image: "/services/whitening.webp",
     description:
       "Professional skin brightening treatments for an even radiant complexion.",
     duration: "45 min",
